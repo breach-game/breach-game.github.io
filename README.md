@@ -16,7 +16,7 @@ Everything is made in the browser, as in the game:
 
 - **The films are not videos.** `assets/js/films.js` draws each one on a canvas as a pure function of time, so they weigh a few kilobytes, can be scrubbed, and their captions are real, translatable text.
 - **The music is not a file.** `assets/js/music.js` generates a slow dark-synth loop with the Web Audio API, like the game’s own soundtrack. No licence question, nothing to download. It plays only after the visitor presses the sound button, and its tension follows the section being read.
-- **No third party, no cookie.** Fonts are self-hosted (Space Grotesk, JetBrains Mono). Visits are counted with a self-hosted [Umami](https://umami.is/) at `umami.mornati.net` (cookieless, no personal data, Do Not Track honoured); clicks on a Play button are counted as the `play` event. The game itself has no analytics. A strict Content Security Policy with Trusted Types is set in every page, and only allows Umami's origin besides the site's own.
+- **No third party, no cookie.** Fonts are self-hosted (Space Grotesk, JetBrains Mono). Visits are counted with a self-hosted [OpenObserve RUM](https://openobserve.ai/docs/user-guide/rum/) at `rum.mornati.net`: the SDK (`openobserve-rum-slim`, Apache-2.0) is served from `assets/js/vendor/`, its session id lives in localStorage (no cookie), no session replay, and `assets/js/rum.js` skips crawlers, Do Not Track and Global Privacy Control. Clicks on a Play button are sent as the `play` action, with where the button was. The game counts its visits and missions the same way. A strict Content Security Policy with Trusted Types is set in every page, and only allows `rum.mornati.net` (to send the counts) besides the site's own origin.
 - **Accessible.** Real buttons, visible focus, 44 px targets, captions in a live region, and `prefers-reduced-motion` stops every animation.
 
 ## Layout
@@ -28,7 +28,7 @@ Everything is made in the browser, as in the game:
 | `src/build.mjs` | turns the two files above into the HTML pages |
 | `index.html`, `fr/`, `docs/`, `fr/docs/`, `404.html` | generated pages, committed so that Pages serves the repository as it is |
 | `assets/css/site.css` | styles, using the game’s colour tokens |
-| `assets/js/` | `main.js` (page behaviour), `hero.js` (network map), `films.js` (explainer films), `music.js` (soundtrack) |
+| `assets/js/` | `main.js` (page behaviour), `hero.js` (network map), `films.js` (explainer films), `music.js` (soundtrack), `rum.js` (visit counting), `vendor/` (the RUM SDK) |
 | `assets/img/shots/` | screenshots of the game, from `breach/docs/screens`, as WebP |
 | `assets/brand/` | logo, favicon and social preview, from the brand kit |
 

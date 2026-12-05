@@ -166,9 +166,10 @@ pnpm --silent --filter @breach/pack-cli run cli check "$PWD/../packs/packs" --co
     <tr><td>Game, fonts, missions</td><td>the site’s own origin</td><td>on load, then cached</td></tr>
     <tr><td>Community catalogue</td><td><code>breach-game.github.io/packs/</code></td><td>when you open Community missions</td></tr>
     <tr><td>Model help</td><td><code>api.anthropic.com</code></td><td>only with your own key, for the uses you switch on</td></tr>
+    <tr><td>Visit and progress counting</td><td><code>rum.mornati.net</code></td><td>page loads, missions started and finished; never with Do Not Track or Global Privacy Control, nor after you switch it off in the settings</td></tr>
   </tbody>
 </table>
-<p>The game’s Content Security Policy only allows those destinations. There is no analytics, no cookie and no third-party script in the game. This presentation site counts its visits with a self-hosted <a href="https://umami.is/">Umami</a>: no cookie, no personal data, and nothing is counted if your browser sends Do Not Track. The full security model, and how to report a problem, are in <a href="https://github.com/breach-game/breach/blob/main/SECURITY.md">SECURITY.md</a>.</p>`,
+<p>The game’s Content Security Policy only allows those destinations. Visits are counted, in the game and on this site, with a self-hosted <a href="https://openobserve.ai/docs/user-guide/rum/">OpenObserve RUM</a>: its script is served from our own origin (no third-party script), it keeps a random session id in your browser’s local storage (no cookie), records no session replay, and never sends what you type in the terminal. In the game it also counts the missions you start and finish, and you can switch it off in the settings. The full security model, and how to report a problem, are in <a href="https://github.com/breach-game/breach/blob/main/SECURITY.md">SECURITY.md</a>.</p>`,
     },
     {
       id: 'faq',
@@ -347,9 +348,10 @@ pnpm --silent --filter @breach/pack-cli run cli check "$PWD/../packs/packs" --co
     <tr><td>Jeu, polices, missions</td><td>l’origine du site</td><td>au chargement, puis en cache</td></tr>
     <tr><td>Catalogue de la communauté</td><td><code>breach-game.github.io/packs/</code></td><td>à l’ouverture des missions de la communauté</td></tr>
     <tr><td>Aide d’un modèle</td><td><code>api.anthropic.com</code></td><td>seulement avec votre clé, pour les usages activés</td></tr>
+    <tr><td>Mesure des visites et de la progression</td><td><code>rum.mornati.net</code></td><td>au chargement des pages, au début et à la fin des missions ; jamais avec Do Not Track ou Global Privacy Control, ni après l’avoir désactivée dans les réglages</td></tr>
   </tbody>
 </table>
-<p>La politique de sécurité du contenu (CSP) du jeu n’autorise que ces destinations. Aucune mesure d’audience, aucun cookie, aucun script tiers dans le jeu. Ce site de présentation compte ses visites avec une instance auto-hébergée d’<a href="https://umami.is/">Umami</a> : aucun cookie, aucune donnée personnelle, et rien n’est compté si votre navigateur envoie Do Not Track. Le modèle de sécurité complet, et comment signaler un problème, sont dans <a href="https://github.com/breach-game/breach/blob/main/SECURITY.md">SECURITY.md</a>.</p>`,
+<p>La politique de sécurité du contenu (CSP) du jeu n’autorise que ces destinations. Les visites sont mesurées, dans le jeu et sur ce site, avec une instance auto-hébergée d’<a href="https://openobserve.ai/docs/user-guide/rum/">OpenObserve RUM</a> : son script est servi par notre propre origine (aucun script tiers), il garde un identifiant de session aléatoire dans le stockage local du navigateur (aucun cookie), n’enregistre aucune session (pas de replay) et n’envoie jamais ce que vous tapez dans le terminal. Dans le jeu, il compte aussi les missions commencées et terminées, et vous pouvez le désactiver dans les réglages. Le modèle de sécurité complet, et comment signaler un problème, sont dans <a href="https://github.com/breach-game/breach/blob/main/SECURITY.md">SECURITY.md</a>.</p>`,
     },
     {
       id: 'faq',
