@@ -4,7 +4,7 @@
  * never anything that comes from outside.
  */
 
-export const GAME = 'https://breach-game.github.io/breach/';
+export const GAME = 'https://breach.insertnocoin.eu/';
 export const ORG = 'https://github.com/breach-game';
 
 const missionsEn = [

@@ -4,7 +4,7 @@
 
 # breach-game.github.io
 
-The presentation site of [BREACH](https://github.com/breach-game/breach), the cybersecurity thriller that runs in your browser. Published at **https://breach-game.github.io/**, in English and French. The game itself is at https://breach-game.github.io/breach/.
+The presentation site of [BREACH](https://github.com/breach-game/breach), the cybersecurity thriller that runs in your browser. Published at **https://breach-game.github.io/**, in English and French. The game itself is at https://breach.insertnocoin.eu/.
 
 ## What is in it
 
